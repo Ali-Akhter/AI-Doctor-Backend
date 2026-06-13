@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blood Test Prediction</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f2f6ff;
+            padding: 20px;
+        }
+
+        .container {
+            width: 600px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px #ccc;
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin: 5px 0 15px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Blood Test Prediction Form</h2>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <label>WBC</label>
+        <input type="number" step="any" name="WBC" required>
+
+        <label>LYMp</label>
+        <input type="number" step="any" name="LYMp" required>
+
+        <label>NEUTp</label>
+        <input type="number" step="any" name="NEUTp" required>
+
+        <label>LYMn</label>
+        <input type="number" step="any" name="LYMn" required>
+
+        <label>NEUTn</label>
+        <input type="number" step="any" name="NEUTn" required>
+
+        <label>RBC</label>
+        <input type="number" step="any" name="RBC" required>
+
+        <label>HGB</label>
+        <input type="number" step="any" name="HGB" required>
+
+        <label>HCT</label>
+        <input type="number" step="any" name="HCT" required>
+
+        <label>MCV</label>
+        <input type="number" step="any" name="MCV" required>
+
+        <label>MCH</label>
+        <input type="number" step="any" name="MCH" required>
+
+        <label>MCHC</label>
+        <input type="number" step="any" name="MCHC" required>
+
+        <label>PLT</label>
+        <input type="number" step="any" name="PLT" required>
+
+        <label>PDW</label>
+        <input type="number" step="any" name="PDW" required>
+
+        <label>PCT</label>
+        <input type="number" step="any" name="PCT" required>
+
+        <button type="submit">Predict Disease</button>
+    </form>
+</div>
+
+</body>
+</html>
